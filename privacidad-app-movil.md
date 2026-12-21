@@ -6,7 +6,7 @@ permalink: /privacidad-app-movil/
 
 # Política de Privacidad de la app móvil MedSystem (personal de salud)
 
-> Versión [1.0] · Vigente desde el 21 de diciembre de 2026 · Publicada por **MACORP@ Soluciones Integral Empresarial** (MACORPA CIA. LTDA.,
+> Versión 1.0 · Vigente desde el 21 de diciembre de 2026 · Publicada por **MACORP@ Soluciones Integral Empresarial** (MACORPA CIA. LTDA.,
 > RUC 1793011152001). Contacto sobre la app: chcortezos10@gmail.com.
 
 Complementa la Política de Privacidad, los Términos de Uso del personal y el aviso de privacidad del personal de la institución que usted elige, y usa sus Definiciones comunes.
