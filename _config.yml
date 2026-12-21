@@ -1,0 +1,7 @@
+title: MedSystem — documentos legales
+description: Política de privacidad de la app móvil MedSystem para el personal de salud.
+lang: es
+theme: jekyll-theme-primer
+markdown: kramdown
+kramdown:
+  input: GFM
